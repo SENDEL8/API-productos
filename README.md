@@ -25,37 +25,30 @@
 
 [Nest](https://github.com/nestjs/nest) framework TypeScript starter repository.
 
-## Project setup
+## Configuración del proyecto
 
 ```bash
 $ npm install
-```
 
-## Compile and run the project
-
-```bash
-# development
+# desarrollo
 $ npm run start
 
-# watch mode
+# modo observador (watch mode)
 $ npm run start:dev
 
-# production mode
+# modo producción
+$ docker-compose down
 $ npm run start:prod
-```
 
-## Run tests
-
-```bash
-# unit tests
+# pruebas unitarias
 $ npm run test
 
-# e2e tests
+# pruebas end-to-end (e2e)
 $ npm run test:e2e
 
-# test coverage
+# cobertura de pruebas
 $ npm run test:cov
-```
+
 
 ## Deployment
 
